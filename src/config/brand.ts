@@ -119,7 +119,7 @@ export const PRODUCT_VERTICALS: ProductVertical[] = [
     moqNote: "MOQ: 10 Pcs Assorted",
     description:
       "High-luster cubic zirconia sets, cocktail rings, and bridal chokers engineered with micro-pavé precision for fast showroom turnover.",
-    image: "/images/cz-rosegold.jpg",
+    image: `${import.meta.env.BASE_URL}images/cz-rosegold.jpg`,
     featured: true,
     tags: ["Micro-Pavé", "High Margin", "Fast Moving"],
   },
@@ -131,7 +131,7 @@ export const PRODUCT_VERTICALS: ProductVertical[] = [
     moqNote: "MOQ: 4 Sets",
     description:
       "Heirloom temple nakshi harams, Rajwadi chokers, and bridal jhumkas finished in signature deep-matte geru and antique gold tones.",
-    image: "/images/antique-bridal.jpg",
+    image: `${import.meta.env.BASE_URL}images/antique-bridal.jpg`,
     featured: true,
     tags: ["Nakshi & Geru", "Wedding Season", "Showstopper"],
   },
@@ -143,7 +143,7 @@ export const PRODUCT_VERTICALS: ProductVertical[] = [
     moqNote: "MOQ: 15 Pcs Assorted",
     description:
       "Hollow-tech Italian-finish chains, daily office pendants, and sleek bracelets crafted to maximize visual volume at lower gram weights.",
-    image: "/images/hero-craft.jpg",
+    image: `${import.meta.env.BASE_URL}images/hero-craft.jpg`,
     tags: ["High Volume", "Hollow-Tech", "Gen-Z & Millennial"],
   },
   {
@@ -154,7 +154,7 @@ export const PRODUCT_VERTICALS: ProductVertical[] = [
     moqNote: "MOQ: 12 Pcs Assorted",
     description:
       "Warm copper-alloyed 18K rose gold contemporary bangles, solitaire-style mounts, and modern minimal bracelets for urban retail counters.",
-    image: "/images/cz-rosegold.jpg",
+    image: `${import.meta.env.BASE_URL}images/cz-rosegold.jpg`,
     tags: ["18K Contemporary", "Urban Showrooms", "CNC Polish"],
   },
   {
@@ -165,7 +165,7 @@ export const PRODUCT_VERTICALS: ProductVertical[] = [
     moqNote: "MOQ: 20 Pcs Tray",
     description:
       "Men's CNC-faceted signet rings, ladies' solitaires, and couple bands cast with zero seam lines and uniform sizing across full trays.",
-    image: "/images/hero-craft.jpg",
+    image: `${import.meta.env.BASE_URL}images/hero-craft.jpg`,
     tags: ["Zero Seam", "Full Size Runs", "Tray Ready"],
   },
 ];

@@ -163,7 +163,7 @@ export function Hero() {
               <div className="relative overflow-hidden rounded-xl border border-white/15 bg-[#0B101B] shadow-2xl shadow-black/60">
                 <div className="aspect-[4/3] w-full overflow-hidden">
                   <img
-                    src="/images/hero-craft.jpg"
+                    src={`${import.meta.env.BASE_URL}images/hero-craft.jpg`}
                     alt="Precision CNC-finished 22K gold casting ring and diamond-cut bangle on dark slate"
                     className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
                   />
